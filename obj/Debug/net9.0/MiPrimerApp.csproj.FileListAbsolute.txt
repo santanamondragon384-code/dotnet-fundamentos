@@ -1,0 +1,14 @@
+C:\Users\Usuario\MiPrimerApp\MiPrimerApp\bin\Debug\net9.0\MiPrimerApp.exe
+C:\Users\Usuario\MiPrimerApp\MiPrimerApp\bin\Debug\net9.0\MiPrimerApp.deps.json
+C:\Users\Usuario\MiPrimerApp\MiPrimerApp\bin\Debug\net9.0\MiPrimerApp.runtimeconfig.json
+C:\Users\Usuario\MiPrimerApp\MiPrimerApp\bin\Debug\net9.0\MiPrimerApp.dll
+C:\Users\Usuario\MiPrimerApp\MiPrimerApp\bin\Debug\net9.0\MiPrimerApp.pdb
+C:\Users\Usuario\MiPrimerApp\MiPrimerApp\obj\Debug\net9.0\MiPrimerApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Usuario\MiPrimerApp\MiPrimerApp\obj\Debug\net9.0\MiPrimerApp.AssemblyInfoInputs.cache
+C:\Users\Usuario\MiPrimerApp\MiPrimerApp\obj\Debug\net9.0\MiPrimerApp.AssemblyInfo.cs
+C:\Users\Usuario\MiPrimerApp\MiPrimerApp\obj\Debug\net9.0\MiPrimerApp.csproj.CoreCompileInputs.cache
+C:\Users\Usuario\MiPrimerApp\MiPrimerApp\obj\Debug\net9.0\MiPrimerApp.dll
+C:\Users\Usuario\MiPrimerApp\MiPrimerApp\obj\Debug\net9.0\refint\MiPrimerApp.dll
+C:\Users\Usuario\MiPrimerApp\MiPrimerApp\obj\Debug\net9.0\MiPrimerApp.pdb
+C:\Users\Usuario\MiPrimerApp\MiPrimerApp\obj\Debug\net9.0\MiPrimerApp.genruntimeconfig.cache
+C:\Users\Usuario\MiPrimerApp\MiPrimerApp\obj\Debug\net9.0\ref\MiPrimerApp.dll
